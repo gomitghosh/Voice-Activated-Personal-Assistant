@@ -10,8 +10,8 @@ import webbrowser
 # API KEYS
 # ==========================
 
-WEATHER_API_KEY = "f0abbb6a375a028993ff6ada1bc45360"
-NEWS_API_KEY = "05d8528e11b44647a39e5c960a1e0d24"
+WEATHER_API_KEY = "WEATHER_API_KEY"
+NEWS_API_KEY = "NEWS_API_KEY"
 
 
 # ==========================
